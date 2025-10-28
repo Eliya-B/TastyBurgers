@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- declaring out language for screen readers, using this screen readers 
+                      will know to read in english-->
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    </head>
+    <title>Stay Hydrated</title>
+    <link rel="stylesheet" href="styles.css" />
+    
+    <body>
+        <!-- allow keyboard and screen readers to jump straight to our main content, rather than using navigation-->
+         <a class="skip-link" href="#main">Skip to main content</a>
+
+         <header>
+            <h1>Stay hydrated in the heat</h1>
+         </header>
+
+         <!-- navigation landmark with label so that assistance technologies can identify it clearly-->
+         <nav aria-label="Primary">
+            <ul>
+                <!-- aria-curent = "page" tells the users which section that are currently in-->
+                <li><a href="#benefits" aria-current="page">Benefits of drinking water</a></li>
+                <li><a href="#tips" aria-current="page">Tips for staying hydrated</a></li>
+                <li><a href="#resources" aria-current="page">additional resources</a></li>
+            </ul>
+         </nav>
+
+         <!-- main landmark is going to give our screen readers a shortcut to the main content-->
+         <main id="main">
+            <!-- aria-labelledby is going to connect the section to it's heading for clarity-->
+            <section id="benefits" aria-labelledby="benefits-heading">
+                <h2 id="benefits-heading">Benefits of drinking water</h2>
+                <p>
+                    Drinking water is essential for staying healthy, especially when it's hot outside
+                </p>
+
+                <!-- alt text is used to describe the image for people who cannot see it-->
+                <img src="water-bottle.png" alt="blue reusable water bottle" width="640" height="350" />
+            </section>
+
+            <section id="tips" aria-labelledby="tips-heading">
+                <h2 id="tips-heading">Tips of staying hydrated</h2>
+                <ul>
+                    <li>Carry a reusable water bottle with you</li>
+                    <li>Set reminders if you don't remember to drink water</li>
+                    <li>Eat water rich foods like fruits and vegetables</li>
+                </ul>
+
+                <!-- alt text is used to describe the image for people who cannot see it-->
+                <!-- <img src="water-bottle.png" alt="blue reusable water bottle" width="640" height="350" /> -->
+            </section>
+
+            <section id="resources" aria-labelledby="resources-heading">
+                <h2 id="resources-heading">Benefits of drinking water</h2>
+                <p>
+                    For more information on staying hydrated, visit the following resources
+                </p>
+                <ul>
+                    <li>
+                        <a href="https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html"
+                        target="_blank" aria-lebel="CDC Nutrition and Drinking water (should open in new tab)">
+                    CDC - Nutrition and Drinking Water</a>
+                    </li>
+                    <li>
+                        <a href="https://www.cdc.gov/drinking-water/"
+                        target="_blank" aria-lebel="CDC Nutrition and Drinking water (should open in new tab)">
+                    CDC - Drinking Water</a>
+                    </li>
+                </ul>
+
+                <!-- alt text is used to describe the image for people who cannot see it
+                <img src="water-bottle.png" alt="blue reusable water bottle" /> -->
+            </section>
+         </main>
+
+         <footer>
+            <p>Stay hydrated in the heat</p>
+         </footer>
+    </body>
+</html>
